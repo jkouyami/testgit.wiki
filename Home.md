@@ -1,1 +1,1 @@
-À alors comme ça y a même pas de wiki
+alors comme ça y a même pas de wiki
